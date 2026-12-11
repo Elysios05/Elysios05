@@ -22,12 +22,40 @@ to a model, a measurable result and a tool people can actually use.
 
 - 🎓 **Télécom SudParis**, 2nd year — currently on exchange at **FRI, University of Ljubljana** (2026/27)
 - 🔬 Working on **model quantization** for face verification, **room acoustics** from a single hand clap, and **collective behaviour** simulation
+- 🎄 Shipped **Chrismas Calendar**, a free online advent-calendar game for long-distance couples, built by directing a team of AI coding agents
 - 🛠️ Building **DiagBase**, an AI pipeline that turns real-estate diagnostic reports into a queryable database
 - 🎯 Looking for a **4+ week internship** in **AI / data engineering / edge AI** — research lab or small team (Paris, Lille, Brussels, UK, Switzerland, Netherlands)
 
 ---
 
-### 🚀 Featured projects
+### ⭐ Flagship project
+
+<table>
+<tr>
+<td width="62%" valign="top">
+
+#### 🎄 [Chrismas Calendar](https://github.com/Elysios05/chrismas-calendar)
+<sub>🌐 public · React 19 · TypeScript · PixiJS 8 · GSAP · Tone.js · Supabase</sub>
+
+**The advent calendar for long-distance couples, played like a mobile game.** Free, no ads, nothing to install: you create a calendar, send one link, and open a door every day together, each on your own side.
+
+- A continuous **isometric world** (mountains, Saint Nicholas village, frozen lake, Christmas market, ice cave, North Pole) with weather and day/night
+- **24 doors, 18 mini-games**, several played **live by two players at once** (quiz, sledding, pictionary, snowball fight, synchronised Christmas movie…)
+- Personal doors each partner prepares for the other (notes and photos), Pingou the penguin as a guide
+- Built as an **AI-agent engineering experiment**: I act as project lead and direct a team of AI agents (world, UI, games, backend, audio, QA) through issues, branches and pull requests
+
+<p>
+  <a href="https://elysios05.github.io/chrismas-calendar/demo/"><img src="https://img.shields.io/badge/%E2%96%B6%20Try%20the%20demo-no%20account%20needed-C0392B?style=for-the-badge" alt="Try the demo"></a>
+</p>
+
+</td>
+<td width="38%" valign="top" align="center">
+<img src="https://raw.githubusercontent.com/Elysios05/chrismas-calendar/main/docs/marketing/captures/demo.gif" width="100%" alt="Chrismas Calendar demo: the living world from the village to the North Pole">
+</td>
+</tr>
+</table>
+
+### 🚀 Other projects
 
 <table>
 <tr>
@@ -92,41 +120,15 @@ Research track (*Image Based Biometry*, FRI): does protecting **hard verificatio
 
 ---
 
-### 🧰 Tech stack
+### 🧰 Technologies used in my projects
 
-**Languages**<br>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python">
-<img src="https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white" alt="Java">
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" alt="TypeScript">
-<img src="https://img.shields.io/badge/SQL-4169E1?style=flat&logo=postgresql&logoColor=white" alt="SQL">
-<img src="https://img.shields.io/badge/Rust-learning-000000?style=flat&logo=rust&logoColor=white" alt="Rust (learning)">
-
-**AI & data**<br>
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white" alt="PyTorch">
-<img src="https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white" alt="NumPy">
-<img src="https://img.shields.io/badge/Pydantic-E92063?style=flat&logo=pydantic&logoColor=white" alt="Pydantic">
-<img src="https://img.shields.io/badge/LLM%20extraction-litellm-6E56CF?style=flat" alt="LLM extraction">
-<img src="https://img.shields.io/badge/Tesseract-OCR-5A5A5A?style=flat" alt="Tesseract OCR">
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat" alt="Matplotlib">
-
-**Backend, web & infra**<br>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white" alt="FastAPI">
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" alt="PostgreSQL">
-<img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy">
-<img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" alt="React">
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" alt="Docker">
-<img src="https://img.shields.io/badge/SLURM-GPU%20cluster-0B3D91?style=flat" alt="SLURM">
-<img src="https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black" alt="Linux">
-<img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" alt="Git">
-
----
-
-### 📊 GitHub activity
-
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Elysios05&show_icons=true&count_private=true&hide_border=true&hide_title=true" alt="GitHub stats">
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Elysios05&layout=compact&hide_border=true" alt="Top languages">
-</p>
+| Project | Stack |
+|---|---|
+| Chrismas Calendar | TypeScript · React · PixiJS · GSAP · Tone.js · Supabase · Playwright |
+| DiagBase | Python · FastAPI · SQLAlchemy · PostgreSQL · React · Docker |
+| Face-verification quantization | Python · PyTorch · SLURM (GPU cluster) |
+| Room identification | Java · Python · Matplotlib |
+| Fish school dynamics | Python · NumPy |
 
 ---
 
