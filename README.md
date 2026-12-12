@@ -34,8 +34,8 @@ to a model, a measurable result and a tool people can actually use.
 <tr>
 <td width="50%" valign="top">
 
-#### DiagBase
-<sub>private · Python · FastAPI · PostgreSQL · React · Docker</sub>
+#### [DiagBase](https://github.com/Elysios05/diagbase)
+<sub>public · Python · FastAPI · PostgreSQL · React · Docker</sub>
 
 **AI extraction of French real-estate diagnostics** (energy, asbestos, lead, electricity…) from PDF, scanned and Word reports into a queryable PostgreSQL base.
 
@@ -114,7 +114,7 @@ A free online advent calendar for long-distance couples: an animated isometric w
 
 | Project | Stack |
 |---|---|
-| DiagBase | Python · FastAPI · SQLAlchemy · PostgreSQL · React · Docker |
+| [DiagBase](https://github.com/Elysios05/diagbase) | Python · FastAPI · SQLAlchemy · PostgreSQL · React · Docker |
 | Face-verification quantization | Python · PyTorch · Slurm (GPU cluster) |
 | Room identification | Java · Python · Matplotlib |
 | Fish school dynamics | Python · NumPy |
